@@ -100,7 +100,7 @@ A Python-based desktop application designed to combine multiple IT administratio
 
 ---
 
-### `02 // FR_OS`
+### `02 // FROS`
 
 **Python Terminal Environment**
 
@@ -127,6 +127,16 @@ A desktop password management project exploring credential organization and secu
 A hands-on environment for Linux administration, networking, virtualization, and self-hosted infrastructure.
 
 **Stack:** `Ubuntu Server` `Docker Compose` `Nginx` `Uptime Kuma` `cAdvisor` `Tailscale`
+
+---
+
+### `05 // AEGIS`
+
+**Local Firewall**
+
+Local firewall built for users to see everything that is happening outside their router.
+
+**Stack:** `Python` `Desktop GUI`
 
 ---
 
